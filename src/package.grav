@@ -18,12 +18,12 @@
 // The contract lives here, below the framework, so a module needs only this
 // (and apogee-container and apogee-config) to describe itself.
 import "std"
-import "apogee-container"
-import "apogee-config"
-import "apogee-http"
-import "apogee-routing"
-import "apogee-auth"
-import "grav-db"
+import { Container } from "apogee-container"
+import { Config } from "apogee-config"
+import { Middleware, Request, Response } from "apogee-http"
+import { Router } from "apogee-routing"
+import { Gate } from "apogee-auth"
+import { Pool } from "grav-db"
 use db.*
 
 namespace apogee {
